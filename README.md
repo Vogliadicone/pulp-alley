@@ -1,2 +1,2 @@
-# pulp-alley
-A system for the Pulp Alley Tabletop Game for Foundry VTT
+# Pulp Alley
+A [Foundry VTT](Foundry VTT) system for the [Pulp Alley](https://www.pulpalley.com/) tabletop skirmish game.
