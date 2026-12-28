@@ -1,0 +1,46 @@
+<section class="pa-sheet">
+  <input class="pa-name" name="name" value="{{actor.name}}" {{disabled (not editable)}}>
+  <div class="pa-row">
+    <label>{{localize "PA.rank"}} <select name="system.rank">{{selectOptions ranks selected=system.rank}}</select></label>
+    <button type="button" data-action="applyRank">{{localize "PA.applyRank"}}</button>
+  </div>
+  <div class="pa-row">
+    {{#if gang}}<label>{{localize "PA.models"}} <input type="number" name="system.models" value="{{system.models}}"></label>
+    {{else}}
+    <label>{{localize "PA.health"}} ({{localize "PA.start"}}) <select name="system.health.start" data-dtype="Number">{{selectOptions healthDice selected=system.health.start}}</select></label>
+    <label>{{localize "PA.current"}} <select name="system.health.current" data-dtype="Number">{{selectOptions healthDice selected=system.health.current}}</select></label>
+    {{/if}}
+    <label>{{localize "PA.knockedOut"}} <input type="checkbox" name="system.knockedOut" {{checked system.knockedOut}}></label>
+  </div>
+  <table>
+    <tr><th></th><th>{{localize "PA.dice"}}</th><th>{{localize "PA.die"}}</th><th>{{localize "PA.hindered"}}</th><th>{{localize "PA.effective"}}</th></tr>
+    {{#each skills}}
+    <tr><th>{{label}}</th>
+      <td><input type="number" min="0" name="system.skills.{{key}}.dice" value="{{dice}}"></td>
+      <td><select name="system.skills.{{key}}.die" data-dtype="Number">{{selectOptions ../dieTypes selected=die}}</select></td>
+      <td><input type="checkbox" name="system.skills.{{key}}.hindered" {{checked hindered}}></td>
+      <td><button type="button" data-action="roll" data-skill="{{key}}">{{effective}}</button></td></tr>
+    {{/each}}
+  </table>
+  <div class="pa-row">
+    <button type="button" data-action="attack">{{localize "PA.fight"}}</button>
+    <button type="button" data-action="shootBrawl">{{localize "PA.shootBrawl"}}</button>
+    <button type="button" data-action="attempt">{{localize "PA.attempt"}}</button>
+    <button type="button" data-action="retreat">{{localize "PA.retreat"}}</button>
+    <button type="button" data-action="peril">{{localize "PA.peril"}}</button>
+    <button type="button" data-action="plot">{{localize "PA.plotPoint"}}</button>
+    <button type="button" data-action="spot">{{localize "PA.spot"}}</button>
+    <button type="button" data-action="hide">{{localize "PA.toggleHidden"}}{{#if system.hidden}} ({{localize "PA.hidden"}}){{/if}}</button>
+  </div>
+  {{#if held}}<h3>{{localize "PA.heldPoints"}}</h3><ul class="pa-list">{{#each held}}
+    <li><div><b>{{name}}</b><br>{{text}}</div>
+      <button type="button" data-action="transfer" data-plot="{{id}}" class="fa-solid fa-right-left" title="{{localize "PA.transfer"}}"></button>
+      <button type="button" data-action="dropPoint" data-plot="{{id}}" class="fa-solid fa-arrow-down" title="{{localize "PA.drop"}}"></button></li>{{/each}}</ul>{{/if}}
+  <details><summary>{{localize "PA.conditions"}}</summary>
+    <label>{{localize "PA.exhausted"}} <input type="checkbox" name="system.exhausted" {{checked system.exhausted}}></label>
+    <p>{{localize "PA.impaired"}}:</p>
+    <div class="pa-grid">{{#each conditions}}<label><input type="checkbox" name="system.impaired.{{key}}" {{checked on}}> {{label}}</label>{{/each}}</div>
+  </details>
+  {{> "systems/pulp-alley/templates/items.hbs"}}
+  <label>{{localize "PA.notes"}}<textarea name="system.notes" rows="3">{{system.notes}}</textarea></label>
+</section>

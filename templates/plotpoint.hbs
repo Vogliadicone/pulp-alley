@@ -1,0 +1,8 @@
+<section class="pa-sheet">
+  <input class="pa-name" name="name" value="{{actor.name}}" {{disabled (not editable)}}>
+  <label>{{localize "PA.major"}} <input type="checkbox" name="system.major" {{checked system.major}}></label>
+  <label>{{localize "PA.noDrop"}} <input type="checkbox" name="system.noDrop" {{checked system.noDrop}}></label>
+  <p>{{localize "PA.holder"}}: {{holder}}</p>
+  {{#if system.challenge.name}}<p>{{localize "PA.plotPoint"}}: {{system.challenge.name}} ({{system.challenge.number}})</p>{{/if}}
+  {{#if system.reward.name}}<p><b>{{system.reward.name}}</b><br>{{localize "PA.scenarioReward"}}: {{system.reward.scenario}}<br>{{localize "PA.leagueReward"}}: {{system.reward.league}}</p>{{/if}}
+</section>

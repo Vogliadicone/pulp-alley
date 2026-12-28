@@ -1,0 +1,1330 @@
+{
+ "PA": {
+  "TypeCharacter": "Character",
+  "rank": "Rank",
+  "leader": "Leader",
+  "sidekick": "Sidekick",
+  "ally": "Ally",
+  "follower": "Follower",
+  "gang": "Gang",
+  "brawl": "Brawl",
+  "shoot": "Shoot",
+  "dodge": "Dodge",
+  "might": "Might",
+  "finesse": "Finesse",
+  "cunning": "Cunning",
+  "applyRank": "Reset to rank defaults",
+  "health": "Health",
+  "start": "Start",
+  "current": "Current",
+  "down": "Down",
+  "knockedOut": "Knocked out",
+  "models": "Models",
+  "hindered": "Hindered",
+  "dice": "Dice",
+  "die": "Die",
+  "effective": "Roll",
+  "notes": "Notes",
+  "add": "Add",
+  "choose": "Choose…",
+  "custom": "Custom",
+  "ability": "Ability",
+  "perk": "Perk",
+  "associate": "Associate",
+  "asset": "Asset",
+  "reward": "Reward",
+  "items": "Abilities, assets and rewards",
+  "scenarioReward": "Scenario reward",
+  "leagueReward": "League reward",
+  "spoiler": "Spoiler",
+  "level": "Level",
+  "description": "Description",
+  "roster": "Roster",
+  "slots": "Slots",
+  "dropHere": "Drag characters here.",
+  "remove": "Remove",
+  "tips": "Tips",
+  "contacts": "Contacts",
+  "backup": "Backup",
+  "gear": "Gear",
+  "reputation": "Reputation",
+  "xp": "XP",
+  "warnLeader": "A league needs exactly one Leader.",
+  "warnSlots": "Too many roster slots used.",
+  "warnSidekick": "Only one Sidekick without Company of Heroes or League of Legends.",
+  "warnAbility": "{name}: check ability count or level.",
+  "bonus": "Bonus / penalty dice",
+  "shift": "Shift die",
+  "roll": "Roll",
+  "fight": "Attack",
+  "successes": "{n} successes",
+  "noDice": "No dice for this skill.",
+  "reroll": "Click a die to re-roll it (once).",
+  "carried": "Successes carried over",
+  "attack": "{a} attacks {d}",
+  "defend": "Defend",
+  "range": "Distance {n}\"",
+  "moved": "Attacker moved over 6\"",
+  "previous": "Earlier fights this turn",
+  "block": "Block",
+  "blocker": "{name} may block",
+  "hits": "{name} takes {n} hits",
+  "healthCheck": "Health check",
+  "apply": "Apply result",
+  "passed": "Passed",
+  "failed": "Failed",
+  "autopass": "Passed automatically",
+  "recovery": "Recovery",
+  "modelsLost": "{n} models removed",
+  "noTarget": "Target exactly one enemy token first.",
+  "peril": "Peril",
+  "plotPoint": "Plot point",
+  "challenge": "{type}: challenge {n}",
+  "drawReward": "Draw reward",
+  "takeReward": "Give to selected character",
+  "cards": "Card table",
+  "hand": "Your hand",
+  "play": "Play",
+  "discard": "Discard",
+  "played": "{name} plays",
+  "setup": "Set up sample decks",
+  "importJson": "Import card file",
+  "resetCards": "This replaces all Pulp Alley decks and hands. Continue?",
+  "drawFor": "Draw 1",
+  "deckLeft": "Cards in deck: {n}",
+  "noCards": "The GM has not set up the decks yet.",
+  "director": "Director",
+  "noDirector": "not decided",
+  "rollDirector": "Roll for Director",
+  "directorRoll": "Director roll",
+  "makeDirector": "Make Director",
+  "direct": "Pick who acts",
+  "picked": "{name} chooses a character",
+  "activate": "Activate",
+  "endActivation": "End activation",
+  "acted": "Acted",
+  "ready": "Ready",
+  "startGame": "Start game",
+  "endTurn": "End turn (Recovery and draw)",
+  "turnOf": "Turn {n} of {max}",
+  "gameOver": "That was the final turn. Time for the scenario wrap-up.",
+  "turns": "Number of turns",
+  "needGM": "A GM must be connected.",
+  "noCharacter": "Select a token or set your character first.",
+  "Catalog": {
+   "agile": {
+    "name": "Agile",
+    "text": "Extra Dodge die."
+   },
+   "animal": {
+    "name": "Animal",
+    "text": "Boosts two skills of your choice (set by hand); cannot shoot."
+   },
+   "aquatic": {
+    "name": "Aquatic",
+    "text": "At home in deep water."
+   },
+   "armored": {
+    "name": "Armored",
+    "text": "Tougher on Health checks but slow unless rushing."
+   },
+   "beast": {
+    "name": "Beast",
+    "text": "Takes no actions; picks two beastly talents for free."
+   },
+   "brainy": {
+    "name": "Brainy",
+    "text": "Better at Dodge and Cunning; cannot brawl."
+   },
+   "brute": {
+    "name": "Brute",
+    "text": "Re-roll a Brawl or Might die once a turn."
+   },
+   "clever": {
+    "name": "Clever",
+    "text": "Extra Cunning die."
+   },
+   "covert": {
+    "name": "Covert",
+    "text": "Hard to spot while hidden."
+   },
+   "crafty": {
+    "name": "Crafty",
+    "text": "Re-roll a Dodge or Cunning die once a turn."
+   },
+   "fierce": {
+    "name": "Fierce",
+    "text": "Extra Brawl die."
+   },
+   "goon": {
+    "name": "Goon",
+    "text": "Takes no actions; picks two combat talents for free."
+   },
+   "hardnosed": {
+    "name": "Hard-Nosed",
+    "text": "Re-roll a Might, Finesse or Cunning die once a turn."
+   },
+   "marksman": {
+    "name": "Marksman",
+    "text": "Extra Shoot die."
+   },
+   "mighty": {
+    "name": "Mighty",
+    "text": "Extra Might die."
+   },
+   "mindless": {
+    "name": "Mindless",
+    "text": "Stronger body, weaker mind."
+   },
+   "monster": {
+    "name": "Monster",
+    "text": "Counts as horrific."
+   },
+   "mounted": {
+    "name": "Mounted",
+    "text": "Can begin on a basic mount."
+   },
+   "plan": {
+    "name": "Plan",
+    "text": "Discard a card once a turn to boost Dodge or Cunning."
+   },
+   "reanimated": {
+    "name": "Reanimated",
+    "text": "Shrugs off single-hit checks; cannot dodge or block."
+   },
+   "savvy": {
+    "name": "Savvy",
+    "text": "Extra Finesse die."
+   },
+   "shadowy": {
+    "name": "Shadowy",
+    "text": "Bonus on opposed spotting."
+   },
+   "sharp": {
+    "name": "Sharp",
+    "text": "Re-roll a Shoot or Finesse die once a turn."
+   },
+   "shortburst": {
+    "name": "Short Burst",
+    "text": "Can use an action for a short burst attack."
+   },
+   "slam": {
+    "name": "Slam",
+    "text": "Discard a card once a turn to boost Brawl or Might."
+   },
+   "sly": {
+    "name": "Sly",
+    "text": "Better at Dodge and Finesse; cannot brawl."
+   },
+   "speedy": {
+    "name": "Speedy",
+    "text": "Longer movement."
+   },
+   "swarm": {
+    "name": "Swarm",
+    "text": "Can spring a peril from hand on enemies in contact."
+   },
+   "trick": {
+    "name": "Trick",
+    "text": "Discard a card once a turn to boost Shoot or Finesse."
+   },
+   "truebeliever": {
+    "name": "True Believer",
+    "text": "Dice equal level, steady against modifiers, no shooting or other abilities."
+   },
+   "twofisted": {
+    "name": "Two-Fisted",
+    "text": "Boosts two skills of your choice (set by hand); cannot shoot."
+   },
+   "winged": {
+    "name": "Winged",
+    "text": "Can fly over terrain and figures."
+   },
+   "big": {
+    "name": "Big",
+    "text": "Tougher and stronger, less nimble."
+   },
+   "burstfire": {
+    "name": "Burst Fire",
+    "text": "Can use an action for a burst template."
+   },
+   "closecombat": {
+    "name": "Close Combat",
+    "text": "Short shooting range; discard to boost Brawl or Shoot."
+   },
+   "daredevil": {
+    "name": "Daredevil",
+    "text": "Bonus on one peril a turn."
+   },
+   "dithering": {
+    "name": "Dithering",
+    "text": "Two free level 1 abilities, but actions are impaired."
+   },
+   "doc": {
+    "name": "Doc",
+    "text": "Helps a down friend recover."
+   },
+   "drag": {
+    "name": "Drag",
+    "text": "Can pull a shot enemy into contact."
+   },
+   "eagleeyed": {
+    "name": "Eagle-Eyed",
+    "text": "Longer close and long ranges."
+   },
+   "faintofheart": {
+    "name": "Faint of Heart",
+    "text": "Two free level 1 abilities, but Recovery is impaired."
+   },
+   "harmless": {
+    "name": "Harmless",
+    "text": "Ignored from afar; never attacks."
+   },
+   "hindrance": {
+    "name": "Hindrance",
+    "text": "Two free level 1 abilities, but two skills are hindered."
+   },
+   "impetuous": {
+    "name": "Impetuous",
+    "text": "Two free level 1 abilities, but no card effects while active."
+   },
+   "insight": {
+    "name": "Insight",
+    "text": "Swap a challenge for one from your hand once a turn."
+   },
+   "intrepid": {
+    "name": "Intrepid",
+    "text": "Longer disengage."
+   },
+   "inventor": {
+    "name": "Inventor",
+    "text": "May start with a piece of equipment."
+   },
+   "longburst": {
+    "name": "Long Burst",
+    "text": "Can use an action for a long burst."
+   },
+   "noblesse": {
+    "name": "Noblesse",
+    "text": "Not removed by a failed Recovery check."
+   },
+   "relentless": {
+    "name": "Relentless",
+    "text": "Advances after dropping an enemy."
+   },
+   "shapeshifter": {
+    "name": "Shapeshifter",
+    "text": "Has a second profile to switch to."
+   },
+   "shock": {
+    "name": "Shock",
+    "text": "Stuns nearby weaker enemies."
+   },
+   "smoke": {
+    "name": "Smoke",
+    "text": "Can lay down a smoke area."
+   },
+   "unearthly": {
+    "name": "Unearthly",
+    "text": "Attackers must fight with their wits or agility."
+   },
+   "unlucky": {
+    "name": "Unlucky",
+    "text": "Two free level 1 abilities; opponents gain cards from their effects."
+   },
+   "aid": {
+    "name": "Aid",
+    "text": "Boosts a nearby friend once a turn."
+   },
+   "bodyguard": {
+    "name": "Bodyguard",
+    "text": "Sidekick takes an attack meant for the Leader."
+   },
+   "brash": {
+    "name": "Brash",
+    "text": "May rush any enemy."
+   },
+   "captain": {
+    "name": "Captain",
+    "text": "Extra gear point for vehicles."
+   },
+   "crackshot": {
+    "name": "Crackshot",
+    "text": "Targets get no cover saves."
+   },
+   "dashing": {
+    "name": "Dashing",
+    "text": "Shoot and Finesse ignore injury."
+   },
+   "deadeye": {
+    "name": "Deadeye",
+    "text": "May shoot any enemy."
+   },
+   "deductive": {
+    "name": "Deductive",
+    "text": "Can use an action to draw a card."
+   },
+   "dreadgaze": {
+    "name": "Dread Gaze",
+    "text": "Stops an enemy from running or shooting."
+   },
+   "gadgeteer": {
+    "name": "Gadgeteer",
+    "text": "Can talk a faulty gadget back into working."
+   },
+   "gearhead": {
+    "name": "Gearhead",
+    "text": "Extra gear point for modifications."
+   },
+   "indomitable": {
+    "name": "Indomitable",
+    "text": "Re-roll a Recovery check."
+   },
+   "moxie": {
+    "name": "Moxie",
+    "text": "No multiple-fight penalty on Brawl."
+   },
+   "musclesofsteel": {
+    "name": "Muscles of Steel",
+    "text": "Brawl and Might ignore injury."
+   },
+   "paralyzer": {
+    "name": "Paralyzer",
+    "text": "Pins an enemy in place."
+   },
+   "quickdodge": {
+    "name": "Quick-Dodge",
+    "text": "Trade die size for extra Dodge dice."
+   },
+   "quickshot": {
+    "name": "Quick-Shot",
+    "text": "Trade die size for extra Shoot dice up close."
+   },
+   "quickstrike": {
+    "name": "Quick-Strike",
+    "text": "Trade die size for extra Brawl dice."
+   },
+   "quickwitted": {
+    "name": "Quick-Witted",
+    "text": "Trade die size for extra dice on a mental or physical skill."
+   },
+   "reach": {
+    "name": "Reach",
+    "text": "Brawls at a short distance."
+   },
+   "ruthless": {
+    "name": "Ruthless",
+    "text": "Shoots into friendly brawls."
+   },
+   "savage": {
+    "name": "Savage",
+    "text": "Brawls a second time."
+   },
+   "shrewd": {
+    "name": "Shrewd",
+    "text": "Dodge and Cunning ignore injury."
+   },
+   "twoguns": {
+    "name": "Two-Guns",
+    "text": "Shoots a second time."
+   },
+   "veteran": {
+    "name": "Veteran",
+    "text": "No multiple-fight penalty on Shoot."
+   },
+   "blaggard": {
+    "name": "Blaggard",
+    "text": "Enemy must discard or be knocked out when dropped in contact."
+   },
+   "cloakanddagger": {
+    "name": "Cloak & Dagger",
+    "text": "Discard to win more spotting checks; short shooting range."
+   },
+   "cloudminds": {
+    "name": "Cloud Minds",
+    "text": "Can hide in plain view."
+   },
+   "commander": {
+    "name": "Commander",
+    "text": "More roster room for junior characters."
+   },
+   "cursedpresence": {
+    "name": "Cursed Presence",
+    "text": "Sends a peril at an enemy from anywhere."
+   },
+   "dangersense": {
+    "name": "Danger Sense",
+    "text": "Passes the first peril each turn."
+   },
+   "darkpresence": {
+    "name": "Dark Presence",
+    "text": "Creates a dangerous dark area around itself."
+   },
+   "disarming": {
+    "name": "Disarming",
+    "text": "Weaker attackers may be limited to dodging."
+   },
+   "drainlife": {
+    "name": "Drain Life",
+    "text": "Recovers after winning a brawl."
+   },
+   "extraordinary": {
+    "name": "Extraordinary",
+    "text": "Raise one d8 skill to d10 (set by hand)."
+   },
+   "flyingtackle": {
+    "name": "Flying Tackle",
+    "text": "Trade Brawl die size to weaken an enemy."
+   },
+   "foul": {
+    "name": "Foul",
+    "text": "Loser gets no Recovery this turn."
+   },
+   "grappler": {
+    "name": "Grappler",
+    "text": "Like Disarming, tested with Might."
+   },
+   "hardboiled": {
+    "name": "Hardboiled",
+    "text": "Enemies dodge worse."
+   },
+   "impervious": {
+    "name": "Impervious",
+    "text": "Harder to shoot, less nimble."
+   },
+   "inhuman": {
+    "name": "Inhuman",
+    "text": "Raise one d10 skill to d12 (set by hand)."
+   },
+   "inspiring": {
+    "name": "Inspiring",
+    "text": "Boosts a friend at long reach."
+   },
+   "intimidating": {
+    "name": "Intimidating",
+    "text": "Like Disarming, tested with Cunning."
+   },
+   "ironwill": {
+    "name": "Iron Will",
+    "text": "Can use an action to recover."
+   },
+   "loyalfollowing": {
+    "name": "Loyal Following",
+    "text": "Temporary characters share league perks."
+   },
+   "luckydevil": {
+    "name": "Lucky Devil",
+    "text": "Blocks activation card effects."
+   },
+   "masterofdisguise": {
+    "name": "Master of Disguise",
+    "text": "Starts hidden and sneaks farther."
+   },
+   "mindblast": {
+    "name": "Mindblast",
+    "text": "Weakens and scatters nearby enemies."
+   },
+   "nervesofsteel": {
+    "name": "Nerves of Steel",
+    "text": "Ignore one penalty a turn."
+   },
+   "rally": {
+    "name": "Rally",
+    "text": "May return a model to a friendly gang."
+   },
+   "regenerate": {
+    "name": "Regenerate",
+    "text": "Recovers on a bigger die."
+   },
+   "rugged": {
+    "name": "Rugged",
+    "text": "Re-roll a die on a failed brawl Health check."
+   },
+   "scoundrel": {
+    "name": "Scoundrel",
+    "text": "Steals a plot point from a fallen enemy."
+   },
+   "summon": {
+    "name": "Summon",
+    "text": "Calls minions."
+   },
+   "tactician": {
+    "name": "Tactician",
+    "text": "Grants nearby gangs a talent."
+   },
+   "untouchable": {
+    "name": "Untouchable",
+    "text": "Always has cover."
+   },
+   "wealthy": {
+    "name": "Wealthy",
+    "text": "Extra resource point."
+   },
+   "armed": {
+    "name": "Armed (Gang)",
+    "text": "Gang shoots without multiple-fight penalty."
+   },
+   "dangerous": {
+    "name": "Dangerous (Gang)",
+    "text": "Gang brawls without multiple-fight penalty."
+   },
+   "disciplined": {
+    "name": "Disciplined (Gang)",
+    "text": "Gang always has cover."
+   },
+   "loyal": {
+    "name": "Loyal (Gang)",
+    "text": "Gang holds out to the last model."
+   },
+   "mob": {
+    "name": "Mob (Gang)",
+    "text": "Cheaper, simpler gang."
+   },
+   "sixthman": {
+    "name": "Sixth-Man (Gang)",
+    "text": "One extra model."
+   },
+   "dominion": {
+    "name": "Dominion",
+    "text": "Trade ordinary assets for minions, cults and gifts."
+   },
+   "altar": {
+    "name": "Altar",
+    "text": "Chance of extra minions."
+   },
+   "amphibians": {
+    "name": "Amphibians",
+    "text": "Characters may take Aquatic."
+   },
+   "base": {
+    "name": "Base",
+    "text": "Chance of a bonus resource."
+   },
+   "companions": {
+    "name": "Companions",
+    "text": "Allies gain an ability; no Sidekick."
+   },
+   "garage": {
+    "name": "Garage",
+    "text": "Gear for vehicles."
+   },
+   "jackofalltrades": {
+    "name": "Jack of All Trades",
+    "text": "Buy the Leader a temporary ability."
+   },
+   "keensenses": {
+    "name": "Keen Senses",
+    "text": "Help dodging one peril a turn."
+   },
+   "longrange": {
+    "name": "Long Range",
+    "text": "Better at long-distance shooting."
+   },
+   "mastermind": {
+    "name": "Mastermind",
+    "text": "A Sidekick leads; more junior slots."
+   },
+   "ontherun": {
+    "name": "On the Run",
+    "text": "Swap a challenge; unused resources expire."
+   },
+   "reanimatedperk": {
+    "name": "Reanimated",
+    "text": "Characters may take Reanimated."
+   },
+   "resourceful": {
+    "name": "Resourceful",
+    "text": "Action to cycle a card."
+   },
+   "shortrange": {
+    "name": "Short Range",
+    "text": "Re-roll in brawls; short shooting range."
+   },
+   "specialists": {
+    "name": "Specialists",
+    "text": "Leader specialises and colleagues improve."
+   },
+   "stable": {
+    "name": "Stable",
+    "text": "Gear for mounts."
+   },
+   "wellarmed": {
+    "name": "Well Armed",
+    "text": "Cancel a penalty before attacking."
+   },
+   "workshop": {
+    "name": "Workshop",
+    "text": "Gear for guns."
+   },
+   "ancientsect": {
+    "name": "Ancient Sect",
+    "text": "Extra contacts for cult assets."
+   },
+   "animals": {
+    "name": "Animals",
+    "text": "Characters may take Animal."
+   },
+   "bastionofscience": {
+    "name": "Bastion of Science",
+    "text": "Extra gear from Cunning."
+   },
+   "calltoarms": {
+    "name": "Call to Arms",
+    "text": "Extra backup from Might."
+   },
+   "companyofheroes": {
+    "name": "Company of Heroes",
+    "text": "Allows a second Sidekick."
+   },
+   "darkpact": {
+    "name": "Dark Pact",
+    "text": "Extra gear for gifts."
+   },
+   "flyers": {
+    "name": "Flyers",
+    "text": "Characters may take Winged."
+   },
+   "greaterpurpose": {
+    "name": "Greater Purpose",
+    "text": "Beating your juniors does not win the Director role."
+   },
+   "nefarious": {
+    "name": "Nefarious",
+    "text": "Shoot into brawls with friends."
+   },
+   "network": {
+    "name": "Network of Supporters",
+    "text": "Extra contacts from Finesse."
+   },
+   "noblesseperk": {
+    "name": "Noblesse",
+    "text": "Characters may take Noblesse."
+   },
+   "overlord": {
+    "name": "Overlord",
+    "text": "Extra minion backup."
+   },
+   "riders": {
+    "name": "Riders",
+    "text": "Characters may take Mounted."
+   },
+   "shapeshifters": {
+    "name": "Shapeshifters",
+    "text": "Characters may take Shapeshifter."
+   },
+   "skilled": {
+    "name": "Skilled",
+    "text": "Re-roll a die on wits or strength skills."
+   },
+   "tenacious": {
+    "name": "Tenacious",
+    "text": "Discard for an early Recovery check."
+   },
+   "daredeviladventurers": {
+    "name": "Daredevil Adventurers",
+    "text": "Characters may take Daredevil."
+   },
+   "eagleeyedtroopers": {
+    "name": "Eagle-Eyed Troopers",
+    "text": "Characters may take Eagle-Eyed."
+   },
+   "intrepidexplorers": {
+    "name": "Intrepid Explorers",
+    "text": "Characters may take Intrepid."
+   },
+   "shadowyagents": {
+    "name": "Shadowy Agents",
+    "text": "Characters may take Shadowy."
+   },
+   "duo": {
+    "name": "Duo",
+    "text": "Just a Leader and a boosted Sidekick."
+   },
+   "leagueoflegends": {
+    "name": "League of Legends",
+    "text": "Four Sidekicks and no Leader."
+   },
+   "exploitweakness": {
+    "name": "Exploit Weakness",
+    "text": "Cancel an enemy ability for a turn."
+   },
+   "fortunesfavor": {
+    "name": "Fortune's Favor",
+    "text": "Swap a challenge for one in hand."
+   },
+   "friendofafriend": {
+    "name": "Friend of a Friend",
+    "text": "Extra contact point."
+   },
+   "gotthegoods": {
+    "name": "Got the Goods",
+    "text": "Extra gear point."
+   },
+   "gotyourback": {
+    "name": "Got Your Back",
+    "text": "Extra backup point."
+   },
+   "intheknow": {
+    "name": "In the Know",
+    "text": "Extra tip."
+   },
+   "infiltrate": {
+    "name": "Infiltrate",
+    "text": "Characters may start hidden."
+   },
+   "luckycharm": {
+    "name": "Lucky Charm",
+    "text": "Leader gets some extra luck."
+   },
+   "misdirection": {
+    "name": "Misdirection",
+    "text": "Delays a random enemy."
+   },
+   "phantomhand": {
+    "name": "Phantom Hand",
+    "text": "Make opponents lose cards."
+   },
+   "researchrumors": {
+    "name": "Research & Rumors",
+    "text": "Discard to help a challenge."
+   },
+   "supplies": {
+    "name": "Supplies",
+    "text": "Leader gets a temporary ability."
+   },
+   "tinker": {
+    "name": "Tinker",
+    "text": "Resources for mounts, vehicles or gadgets."
+   },
+   "trickery": {
+    "name": "Trickery & Tactics",
+    "text": "Draw on the Leader's plot point successes."
+   },
+   "twistoffate": {
+    "name": "Twist of Fate",
+    "text": "Exchange cards instead of drawing."
+   },
+   "bloodfrenzy": {
+    "name": "Blood Frenzy",
+    "text": "After dropping an enemy in a brawl, charge toward the next one."
+   },
+   "concentrate": {
+    "name": "Concentrate",
+    "text": "Once a turn, +2 on one skill until the turn ends."
+   },
+   "consume": {
+    "name": "Consume",
+    "text": "An injured enemy in contact must discard or be knocked out."
+   },
+   "creeper": {
+    "name": "Creeper",
+    "text": "Two free Epic abilities, but very slow."
+   },
+   "dauntless": {
+    "name": "Dauntless",
+    "text": "Injuries never affect skill dice."
+   },
+   "doubledealing": {
+    "name": "Double-Dealing",
+    "text": "May act before fighting when starting engaged."
+   },
+   "giant": {
+    "name": "Giant",
+    "text": "Tougher and stronger, less nimble; can be hit by direct gun fire."
+   },
+   "immolate": {
+    "name": "Immolate",
+    "text": "Action: a large burst at long reach."
+   },
+   "insidious": {
+    "name": "Insidious",
+    "text": "Nearby enemies recover with difficulty."
+   },
+   "juggernaut": {
+    "name": "Juggernaut",
+    "text": "Movement cannot be restricted."
+   },
+   "longreach": {
+    "name": "Long Reach",
+    "text": "Brawls at range."
+   },
+   "mend": {
+    "name": "Mend",
+    "text": "A passed Recovery restores two steps."
+   },
+   "mesmerize": {
+    "name": "Mesmerize",
+    "text": "Full action: win a contest of wits to control an enemy activation."
+   },
+   "monstrous": {
+    "name": "Monstrous",
+    "text": "Takes one hit less, but dodges worse."
+   },
+   "predator": {
+    "name": "Predator",
+    "text": "Starts hidden, sneaks far and spots better."
+   },
+   "protection": {
+    "name": "Protection",
+    "text": "Passes every peril."
+   },
+   "rampage": {
+    "name": "Rampage",
+    "text": "The area around it is perilous for enemies."
+   },
+   "revive": {
+    "name": "Revive",
+    "text": "Once a turn, discard to pass Recovery."
+   },
+   "unspeakable": {
+    "name": "Unspeakable",
+    "text": "Weaker enemies nearby are penalised."
+   },
+   "friendlylocal": {
+    "name": "Friendly Local",
+    "text": "A random junior helper."
+   },
+   "goodrumors": {
+    "name": "Good Rumors",
+    "text": "Extra card on turn 1."
+   },
+   "snitch": {
+    "name": "Snitch",
+    "text": "Better Director roll."
+   },
+   "maneuvers": {
+    "name": "A Few Maneuvers",
+    "text": "Leader may contest the Director role once."
+   },
+   "unexpectedally": {
+    "name": "Unexpected Ally",
+    "text": "A random ally-level helper."
+   },
+   "savoirfaire": {
+    "name": "Savoir-Faire",
+    "text": "Leader passes one challenge."
+   },
+   "informant": {
+    "name": "Informant",
+    "text": "Draw a card on becoming Director."
+   },
+   "quicktravelc": {
+    "name": "Quick Travel",
+    "text": "Choose your random event."
+   },
+   "onestepahead": {
+    "name": "One Step Ahead",
+    "text": "Leader gains a defensive talent."
+   },
+   "disguise": {
+    "name": "Disguise",
+    "text": "Leader starts hidden."
+   },
+   "doublecross": {
+    "name": "Double-Cross!",
+    "text": "Leader may turn a junior enemy once."
+   },
+   "divingsuit": {
+    "name": "Diving Suit",
+    "text": "At home in water."
+   },
+   "gadgetx": {
+    "name": "Gadget X",
+    "text": "Pass one plot point."
+   },
+   "smokegrenades": {
+    "name": "Smoke Grenades",
+    "text": "One smoke area."
+   },
+   "utilitybelt": {
+    "name": "Utility Belt",
+    "text": "Pass one peril."
+   },
+   "vest": {
+    "name": "Bulletproof Vest",
+    "text": "Always in cover."
+   },
+   "chemicalx": {
+    "name": "Chemical X",
+    "text": "Grants a talent."
+   },
+   "explosives": {
+    "name": "Explosives",
+    "text": "Plant charges and set them off."
+   },
+   "flightpack": {
+    "name": "Flight Pack",
+    "text": "Lets you fly."
+   },
+   "deflector": {
+    "name": "Deflector",
+    "text": "Better dodging."
+   },
+   "bodyarmor": {
+    "name": "Body Armor",
+    "text": "Heavy protection."
+   },
+   "microgrenades": {
+    "name": "Microgrenades",
+    "text": "Grants burst fire."
+   },
+   "quicktravelg": {
+    "name": "Quick Travel",
+    "text": "Choose your random event."
+   },
+   "weaponx": {
+    "name": "Weapon X",
+    "text": "Better shooting or brawling."
+   },
+   "jetpack": {
+    "name": "Experimental Jetpack",
+    "text": "One jump to anywhere, with a risk."
+   },
+   "boombot": {
+    "name": "Boom-Bot",
+    "text": "A small helper that explodes."
+   },
+   "rayprojector": {
+    "name": "Ray Projector",
+    "text": "Variable Shoot boost."
+   },
+   "boots": {
+    "name": "7-League Boots",
+    "text": "Extra movement."
+   },
+   "gauntlet": {
+    "name": "Shock Gauntlet",
+    "text": "Variable Brawl boost."
+   },
+   "spanner": {
+    "name": "Sonic Spanner",
+    "text": "Replaces a challenge roll."
+   },
+   "teslashield": {
+    "name": "Tesla Shield",
+    "text": "Cancels some hits."
+   },
+   "phasevest": {
+    "name": "Phase Vest",
+    "text": "Leave and reappear elsewhere."
+   },
+   "eyesandears": {
+    "name": "Eyes and Ears",
+    "text": "Extra card on turn 1."
+   },
+   "following": {
+    "name": "The Following",
+    "text": "Junior minions may arrive each turn."
+   },
+   "dreams": {
+    "name": "Receive Dreams",
+    "text": "Better Director roll."
+   },
+   "brethren": {
+    "name": "The Brethren",
+    "text": "Stronger minions may arrive each turn."
+   },
+   "darkoath": {
+    "name": "Dark Oath",
+    "text": "Draw a card on becoming Director."
+   },
+   "senddreams": {
+    "name": "Send Dreams",
+    "text": "Leader may contest the Director role once."
+   },
+   "bloodoath": {
+    "name": "Blood Oath",
+    "text": "Sacrifice a junior for a Leader talent."
+   },
+   "heartsminds": {
+    "name": "Hearts and Minds",
+    "text": "A colleague is spent to pass Recovery."
+   },
+   "unspeakableoath": {
+    "name": "Unspeakable Oath",
+    "text": "Leader gains a dark talent."
+   },
+   "possession": {
+    "name": "Possession",
+    "text": "Leader may take over a junior enemy once."
+   },
+   "auraofnight": {
+    "name": "Aura of Night",
+    "text": "Untouchable by attacks for a turn."
+   },
+   "glyphknowing": {
+    "name": "Glyph of Knowing",
+    "text": "Pass one challenge."
+   },
+   "shadowstep": {
+    "name": "Shadow Step",
+    "text": "Step elsewhere nearby instead of moving."
+   },
+   "talisman": {
+    "name": "Talisman",
+    "text": "Always in cover."
+   },
+   "rune": {
+    "name": "Ensorcelled Rune",
+    "text": "Grants a talent."
+   },
+   "glyphdefense": {
+    "name": "Glyph of Defense",
+    "text": "Extra Dodge die."
+   },
+   "doppelganger": {
+    "name": "Doppelganger",
+    "text": "Copy a junior character."
+   },
+   "glyphpower": {
+    "name": "Glyph of Power",
+    "text": "Grants a combat talent."
+   },
+   "scry": {
+    "name": "Scry",
+    "text": "Choose your random event."
+   },
+   "summoningcircle": {
+    "name": "Summoning Circle",
+    "text": "Calls a group of minions."
+   },
+   "brawler1": {
+    "name": "Brawler (L1)",
+    "text": ""
+   },
+   "shooter1": {
+    "name": "Shooter (L1)",
+    "text": ""
+   },
+   "scout1": {
+    "name": "Scout (L1)",
+    "text": ""
+   },
+   "animal1": {
+    "name": "Animal (L1)",
+    "text": ""
+   },
+   "brawler2": {
+    "name": "Brawler (L2)",
+    "text": ""
+   },
+   "shooter2": {
+    "name": "Shooter (L2)",
+    "text": ""
+   },
+   "scout2": {
+    "name": "Scout (L2)",
+    "text": ""
+   },
+   "animal2": {
+    "name": "Animal (L2)",
+    "text": ""
+   },
+   "armedgang": {
+    "name": "Armed Gang",
+    "text": ""
+   },
+   "dangerousgang": {
+    "name": "Dangerous Gang",
+    "text": ""
+   },
+   "brawler3": {
+    "name": "Brawler (L3)",
+    "text": ""
+   },
+   "shooter3": {
+    "name": "Shooter (L3)",
+    "text": ""
+   },
+   "scout3": {
+    "name": "Scout (L3)",
+    "text": ""
+   },
+   "animal3": {
+    "name": "Animal (L3)",
+    "text": ""
+   },
+   "livingdead": {
+    "name": "Living Dead",
+    "text": ""
+   },
+   "mindlessminion": {
+    "name": "Mindless Minion",
+    "text": ""
+   },
+   "swarmminion": {
+    "name": "Swarm Minion",
+    "text": ""
+   },
+   "flyer": {
+    "name": "Flyer",
+    "text": ""
+   },
+   "guardian": {
+    "name": "Guardian",
+    "text": ""
+   },
+   "cultist": {
+    "name": "Cultist",
+    "text": ""
+   },
+   "fanatic": {
+    "name": "Fanatic",
+    "text": ""
+   },
+   "mobminion": {
+    "name": "Mob",
+    "text": ""
+   },
+   "fiends": {
+    "name": "Fiends",
+    "text": ""
+   },
+   "skinwalker": {
+    "name": "Skin-Walker",
+    "text": ""
+   },
+   "spawn": {
+    "name": "Spawn",
+    "text": ""
+   },
+   "mutant": {
+    "name": "Mutant",
+    "text": ""
+   },
+   "spectre": {
+    "name": "Spectre",
+    "text": ""
+   }
+  },
+  "epic": "Epic",
+  "use": "Use",
+  "used": "Already used this turn or scenario.",
+  "uses": "{name} uses {item}",
+  "discardCard": "Card to discard",
+  "needDiscard": "Choose a card to discard first.",
+  "cover": "In cover",
+  "coverSave": "Cover save",
+  "rugged": "Rugged re-roll",
+  "rerollWith": "Re-roll with {name}",
+  "burst": "Burst",
+  "burstTargets": "Target every figure the template touches first.",
+  "hidden": "Hidden",
+  "toggleHidden": "Hide / reveal",
+  "spot": "Spot target",
+  "spotted": "{name} is spotted",
+  "unseen": "{name} stays hidden",
+  "ambush": "Ambush",
+  "targetHidden": "That figure is hidden. Spot it first.",
+  "replace": "Replace challenge",
+  "noReplace": "The selected character has nothing that can replace a challenge now.",
+  "winner": "{name} wins",
+  "tie": "No clear winner",
+  "xvalue": "X = {n}",
+  "mishap": "Mishap! The gadget fails: remove it and resolve this card as a peril.",
+  "gain": "+{n} {what}",
+  "recruit": "Recruit backup or minion",
+  "temporary": "Temporary",
+  "chooseGrant": "Choose the talent",
+  "contacts_g": "Contacts assets",
+  "gear_g": "Gear assets",
+  "gadget_g": "Gadgets",
+  "cult_g": "Cult assets",
+  "gift_g": "Gifts",
+  "backup_g": "Backup",
+  "minion_g": "Minions",
+  "warnEpic": "{name}: check the Epic rules (one Epic ability, no other characters on the roster).",
+  "impaired": "Impaired",
+  "action": "Action",
+  "movement": "Movement",
+  "exhausted": "Exhausted",
+  "conditions": "Conditions",
+  "unhinder": "Discard to cancel hindered",
+  "splitDice": "Split {n} dice",
+  "splitRange": "Split attacks need all targets in contact, or all in close range.",
+  "splitWrong": "Give every enemy at least one die if possible, without exceeding the pool.",
+  "shootBrawl": "Shoot into brawl",
+  "friendInBrawl": "There is a friend in that brawl.",
+  "major": "Major plot point",
+  "minor": "Minor plot point",
+  "noDrop": "Cannot be dropped",
+  "holder": "Held by",
+  "heldPoints": "Held plot points",
+  "attempt": "Attempt plot point",
+  "targetPoint": "Place your token and target a plot point.",
+  "notInContact": "You must be in base contact with a free plot point.",
+  "continuePoint": "Attempt the plot point",
+  "claim": "Claim",
+  "keep": "Keep successes",
+  "fumble": "Drop it",
+  "activationEnds": "You dodged, so the activation ends.",
+  "transfer": "Transfer",
+  "drop": "Drop",
+  "targetFriend": "Target a friendly figure.",
+  "noTransfer": "Too far away, or this point cannot be moved.",
+  "dropped": "{name} drops {point}",
+  "droppedBy": "Dropped by {name}",
+  "nowHolds": "{name} now holds {point}",
+  "keptSuccesses": "{n} successes kept for {point}",
+  "scoundrelTake": "Scoundrel: take it",
+  "retreat": "Retreat",
+  "confirmRetreat": "Remove this figure from the scenario? Its plot points are dropped.",
+  "newScenario": "New scenario",
+  "confirmScenario": "Discard all hands and place new plot points on this scene?",
+  "randomEvents": "Random events",
+  "wrapUp": "Scenario wrap-up",
+  "confirmWrapUp": "Score the scenario, apply rewards and recover all leagues? Do this once.",
+  "victory": "{n} victory points",
+  "first": "most points",
+  "event1": "Delayed: one random figure deploys on turn 2.",
+  "event2": "Low visibility: line of sight 12 inches.",
+  "event3": "Perilous: add a perilous area near the centre.",
+  "event4": "Early warning: Leader gets +1 on the first peril.",
+  "event5": "Reconnoiter: no fast moves or attacks on turn 1.",
+  "event6": "Well prepared: one extra card on turn 1.",
+  "event7": "Familiar area: better Director roll.",
+  "event8": "Friendly local: a random junior backup.",
+  "event9": "Subterfuge: one random figure may start hidden.",
+  "event10": "Spies: look at an opponent's hand on turn 1.",
+  "rep10": "Local Support: re-roll the random event.",
+  "rep15": "Training: +1 XP.",
+  "rep20": "Surplus: +1 resource.",
+  "rep25": "Regional Influence: +1 roster slot.",
+  "rep30": "Secret Invitation: may join a society.",
+  "rep35": "Underworld Contacts: better Director roll.",
+  "rep40": "Bolster: +1 XP.",
+  "rep45": "Payoff: +1 resource.",
+  "rep50": "Accomplice: extra Associate.",
+  "rep55": "Secret Meeting: society rank 2.",
+  "rep60": "Privileged Access: extra card on turn 1.",
+  "rep65": "Advanced Training: +1 XP.",
+  "rep70": "Fortuitous Discovery: +1 resource.",
+  "rep75": "Known Associate: extra Associate.",
+  "rep80": "Secret Agenda: society rank 3.",
+  "rep85": "Nationally Recognized: better first Leader Recovery.",
+  "rep90": "Guru: +1 XP.",
+  "rep95": "Windfall: +1 resource.",
+  "rep100": "World Famous: +1 roster slot.",
+  "rep125": "Secret War: society rank 4.",
+  "rep150": "Government Contacts: +1 Tips per scenario.",
+  "rep175": "Legendary: +1 XP, and more every 25 points."
+ },
+ "TYPES": {
+  "Actor": {
+   "character": "Character",
+   "league": "League",
+   "plotpoint": "Plot point"
+  },
+  "Item": {
+   "ability": "Ability",
+   "perk": "Perk",
+   "associate": "Associate",
+   "asset": "Asset",
+   "reward": "Reward"
+  },
+  "Card": {
+   "fortune": "Fortune card",
+   "reward": "Reward card"
+  }
+ }
+}

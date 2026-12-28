@@ -1,0 +1,12 @@
+<section class="pa-sheet">
+  {{#if ready}}<p>{{left}}</p>
+  <div class="pa-row"><button type="button" data-action="draw">{{localize "PA.drawFor"}}</button><button type="button" data-action="peril">{{localize "PA.peril"}}</button></div>
+  {{else}}<p>{{localize "PA.noCards"}}</p>{{/if}}
+  {{#if gm}}<div class="pa-row"><button type="button" data-action="sample">{{localize "PA.setup"}}</button><button type="button" data-action="import">{{localize "PA.importJson"}}</button></div>
+  <div class="pa-row"><button type="button" data-action="scenario">{{localize "PA.newScenario"}}</button><button type="button" data-action="wrapUp">{{localize "PA.wrapUp"}}</button></div>{{/if}}
+  <h3>{{localize "PA.hand"}}</h3>
+  {{#each cards}}
+  <article class="pa-fortune" data-id="{{id}}"><b>{{name}}</b> <small>{{timing}}</small><p>{{effect}}</p>
+    <div class="pa-row"><button type="button" data-action="play">{{localize "PA.play"}}</button><button type="button" data-action="discard">{{localize "PA.discard"}}</button></div></article>
+  {{/each}}
+</section>

@@ -1,0 +1,12 @@
+<section class="pa-sheet">
+  <input class="pa-name" name="name" value="{{item.name}}" {{disabled (not editable)}}>
+  {{#if reward}}
+  <label>{{localize "PA.scenarioReward"}}<textarea name="system.scenario">{{system.scenario}}</textarea></label>
+  <label>{{localize "PA.leagueReward"}}<textarea name="system.league">{{system.league}}</textarea></label>
+  <label>{{localize "PA.spoiler"}} <input type="checkbox" name="system.spoiler" {{checked system.spoiler}}></label>
+  {{else}}
+  <label>{{localize "PA.level"}} <input type="number" name="system.level" value="{{system.level}}"></label>
+  {{#if text}}<p>{{text}}</p>{{/if}}
+  <label>{{localize "PA.description"}}<textarea name="system.description" rows="6">{{system.description}}</textarea></label>
+  {{/if}}
+</section>

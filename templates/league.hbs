@@ -1,0 +1,17 @@
+<section class="pa-sheet">
+  <input class="pa-name" name="name" value="{{actor.name}}" {{disabled (not editable)}}>
+  <div class="pa-grid">{{#each resources}}<label>{{label}}<input type="number" name="system.resources.{{key}}" value="{{value}}"></label>{{/each}}</div>
+  <h3>{{localize "PA.roster"}} ({{localize "PA.slots"}}: {{used}}/{{max}})</h3>
+  {{#each warnings}}<p class="pa-warn">{{this}}</p>{{/each}}
+  <ul class="pa-list">
+    {{#each members}}
+    <li data-uuid="{{uuid}}"><a data-action="openMember">{{name}}</a> <small>{{rank}}</small>
+      <button type="button" data-action="removeMember" class="fa-solid fa-xmark" aria-label="{{localize "PA.remove"}}"></button></li>
+    {{else}}<li>{{localize "PA.dropHere"}}</li>{{/each}}
+  </ul>
+  {{#if reputation}}<details><summary>{{localize "PA.reputation"}}</summary><ul>{{#each reputation}}<li>{{n}}: {{text}}</li>{{/each}}</ul></details>{{/if}}
+  <select class="pa-recruit"><option value="">{{localize "PA.recruit"}}</option>
+    {{#each recruits}}<optgroup label="{{label}}">{{#each entries}}<option value="{{value}}">{{label}}</option>{{/each}}</optgroup>{{/each}}</select>
+  {{> "systems/pulp-alley/templates/items.hbs"}}
+  <label>{{localize "PA.notes"}}<textarea name="system.notes" rows="3">{{system.notes}}</textarea></label>
+</section>

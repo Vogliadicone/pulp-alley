@@ -1,0 +1,19 @@
+.pulp-alley .window-content { overflow-y: auto; }
+.pulp-alley .pa-sheet { display: flex; flex-direction: column; gap: .5rem; }
+.pulp-alley .pa-name { font-size: 1.4rem; height: auto; }
+.pa-row { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
+.pa-row > button, .pa-row > label { flex: 1; }
+.pulp-alley table input[type=number] { width: 4rem; }
+.pa-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: .4rem; }
+.pa-list { list-style: none; padding: 0; margin: 0; }
+.pa-list li { display: flex; gap: .5rem; align-items: center; margin: 0 0 .4rem; }
+.pa-list li > div, .pa-list li > a { flex: 1; }
+.pa-list button { flex: 0 0 2rem; }
+.pa-fortune { border: 1px solid var(--color-border-light-primary, #888); border-radius: 4px; padding: .5rem; }
+.pa-warn { color: var(--color-level-warning, #b86b00); margin: 0; }
+.pa-dice { display: flex; flex-wrap: wrap; gap: 4px; }
+.pa-card .pa-dice button { width: 2.2rem; flex: 0 0 2.2rem; }
+.pa-card .pa-dice button.hit { font-weight: bold; border: 2px solid var(--color-level-success, #2e7d32); }
+.pa-card .pa-dice button.used { font-style: italic; }
+.pa-banner { padding: .5rem; display: flex; flex-direction: column; gap: .3rem; flex: 0 0 auto; }
+.pa-banner p { margin: 0; }

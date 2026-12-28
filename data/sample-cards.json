@@ -1,0 +1,134 @@
+{
+ "fortune": [
+  {
+   "name": "Lucky Break",
+   "timing": "When you roll",
+   "effect": "Re-roll one die.",
+   "skills": [
+    "might",
+    "finesse"
+   ],
+   "number": 1,
+   "icon": "",
+   "cardId": "T1",
+   "limit": 8,
+   "count": 8
+  },
+  {
+   "name": "Loose Floorboards",
+   "timing": "Any time",
+   "effect": "Test card: an enemy faces a peril.",
+   "skills": [
+    "finesse",
+    "dodge"
+   ],
+   "number": 2,
+   "icon": "alarm",
+   "cardId": "T2",
+   "limit": 8,
+   "count": 8
+  },
+  {
+   "name": "Second Wind",
+   "timing": "End of turn",
+   "effect": "Test card: one Recovery re-roll.",
+   "skills": [
+    "might",
+    "cunning"
+   ],
+   "number": 1,
+   "icon": "",
+   "cardId": "T3",
+   "limit": 8,
+   "count": 8
+  },
+  {
+   "name": "Smoke in the Alley",
+   "timing": "Enemy activates",
+   "effect": "Test card: minus one die on a shot.",
+   "skills": [
+    "cunning",
+    "shoot"
+   ],
+   "number": 2,
+   "icon": "",
+   "cardId": "T4",
+   "limit": 8,
+   "count": 8
+  },
+  {
+   "name": "Quick Thinking",
+   "timing": "Your activation",
+   "effect": "Test card: plus one die.",
+   "skills": [
+    "cunning",
+    "finesse"
+   ],
+   "number": 3,
+   "icon": "",
+   "cardId": "T5",
+   "limit": 8,
+   "count": 8
+  },
+  {
+   "name": "Haymaker",
+   "timing": "In a brawl",
+   "effect": "Test card: plus one Brawl die.",
+   "skills": [
+    "brawl",
+    "might"
+   ],
+   "number": 2,
+   "icon": "",
+   "cardId": "T6",
+   "limit": 8,
+   "count": 8
+  },
+  {
+   "name": "Lost Map",
+   "timing": "Any time",
+   "effect": "Test card: draw two cards, discard one.",
+   "skills": [
+    "cunning",
+    "might"
+   ],
+   "number": 3,
+   "icon": "",
+   "cardId": "T7",
+   "limit": 8,
+   "count": 8
+  }
+ ],
+ "rewards": [
+  {
+   "name": "Test reward 1",
+   "scenario": "Test scenario bonus.",
+   "league": "+1 XP",
+   "spoiler": false
+  },
+  {
+   "name": "Test reward 2",
+   "scenario": "Test scenario bonus.",
+   "league": "+1 Tips",
+   "spoiler": false
+  },
+  {
+   "name": "Test reward 3",
+   "scenario": "Test scenario bonus.",
+   "league": "+1 Gear",
+   "spoiler": false
+  },
+  {
+   "name": "Test reward 4",
+   "scenario": "Test scenario bonus.",
+   "league": "+1 Contacts",
+   "spoiler": false
+  },
+  {
+   "name": "Test reward 5",
+   "scenario": "Test scenario bonus.",
+   "league": "+1 Backup",
+   "spoiler": false
+  }
+ ]
+}

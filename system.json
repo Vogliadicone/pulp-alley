@@ -1,0 +1,64 @@
+{
+  "id": "pulp-alley",
+  "title": "Pulp Alley (unofficial)",
+  "description": "Unofficial system for playing the Pulp Alley skirmish game in Foundry VTT. Rulebook and card decks not included.",
+  "version": "0.1.2",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "authors": [
+    {
+      "name": "Voglia-Dicon"
+    }
+  ],
+  "esmodules": [
+    "module/pulp-alley.mjs"
+  ],
+  "styles": [
+    {
+      "src": "styles/pulp-alley.css"
+    }
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "documentTypes": {
+    "Actor": {
+      "character": {
+        "htmlFields": [
+          "notes"
+        ]
+      },
+      "league": {
+        "htmlFields": [
+          "notes"
+        ]
+      },
+      "plotpoint": {}
+    },
+    "Item": {
+      "ability": {},
+      "perk": {},
+      "associate": {},
+      "asset": {},
+      "reward": {}
+    },
+    "Card": {
+      "fortune": {},
+      "reward": {}
+    }
+  },
+  "grid": {
+    "distance": 1,
+    "units": "\""
+  },
+  "socket": false,
+  "url": "https://github.com/Voglia-Dicon/pulp-alley",
+  "manifest": "https://github.com/Voglia-Dicon/pulp-alley/releases/latest/download/system.json",
+  "download": "https://github.com/Voglia-Dicon/pulp-alley/releases/download/v0.1.2/pulp-alley.zip"
+}

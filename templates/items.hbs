@@ -1,0 +1,15 @@
+<h3>{{localize "PA.items"}}</h3>
+{{#if uses}}<div class="pa-row">{{#each uses}}<span data-id="{{id}}"><button type="button" data-action="useItem" data-key="{{key}}">{{localize "PA.use"}}: {{name}}</button></span>{{/each}}</div>{{/if}}
+<ul class="pa-list">
+  {{#each items}}
+  <li data-id="{{id}}"><div><b>{{name}}</b> <small>{{type}}</small><br>{{text}}</div>
+    <button type="button" data-action="editItem" class="fa-solid fa-pen" aria-label="Edit"></button>
+    <button type="button" data-action="deleteItem" class="fa-solid fa-trash" aria-label="{{localize "PA.remove"}}"></button></li>
+  {{/each}}
+</ul>
+{{#if editable}}
+<select class="pa-add">
+  <option value="">{{localize "PA.add"}}: {{localize "PA.choose"}}</option>
+  {{#each catalog}}<optgroup label="{{label}}">{{#each entries}}<option value="{{value}}">{{label}}</option>{{/each}}</optgroup>{{/each}}
+</select>
+{{/if}}
