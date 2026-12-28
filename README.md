@@ -1,5 +1,5 @@
 # Pulp Alley
-A [Foundry VTT](Foundry VTT) system for the [Pulp Alley](https://www.pulpalley.com/) tabletop skirmish game.
+A unofficial [Foundry VTT](https://foundryvtt.com/) system for the [Pulp Alley](https://www.pulpalley.com/) tabletop skirmish game.
 
 WIP
 
@@ -13,7 +13,7 @@ WIP
 In Foundry's setup screen, open **Install Systems** and paste this manifest URL:
 
 ```
-https://github.com/Vogliadicone/pulp-alley/releases/latest/download/module.json
+https://github.com/Vogliadicone/pulp-alley/releases/latest/download/system.json
 ```
 
 ## Issues
