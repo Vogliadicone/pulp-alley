@@ -6,7 +6,7 @@ WIP
 ## Requirements
 
 - Foundry VTT 14+ (tested with 14.371)
-- English interface (The module has only been tested in English)
+- English interface (The system has only been tested in English)
 
 ## Installation
 
@@ -26,4 +26,4 @@ This module has been developed with the help of AI (Claude). The code has been r
 
 ## License
 
-[MIT](LICENSE). This is an unofficial fan module, not endorsed by Pulp Alley.
+[MIT](LICENSE). This is an unofficial fan system, not endorsed by Pulp Alley.
