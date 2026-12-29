@@ -2,7 +2,7 @@
   "id": "pulp-alley",
   "title": "Pulp Alley",
   "description": "Unofficial system for playing the Pulp Alley skirmish game in Foundry VTT. Rulebook and card decks not included.",
-  "version": "0.1.2",
+  "version": "0.1.0",
   "compatibility": {
     "minimum": "14",
     "verified": "14"
@@ -60,5 +60,5 @@
   "socket": false,
   "url": "https://github.com/Vogliadicone/pulp-alley",
   "manifest": "https://github.com/Vogliadicone/pulp-alley/releases/latest/download/system.json",
-  "download": "https://github.com/Vogliadicone/pulp-alley/releases/download/v0.1.2/pulp-alley.zip"
+  "download": "https://github.com/Vogliadicone/pulp-alley/releases/download/v0.1.0/pulp-alley.zip"
 }
